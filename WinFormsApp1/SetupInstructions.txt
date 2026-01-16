@@ -1,0 +1,16 @@
+# Antigravity Database Setup Instructions
+
+To initialize the database with the schema and seed data, follow these steps:
+
+1.  Open the **Package Manager Console** in Visual Studio (Tools -> NuGet Package Manager -> Package Manager Console).
+2.  Ensure the **Default project** is set to `WinFormsApp1`.
+3.  Run the following command to create the initial migration:
+    ```powershell
+    Add-Migration InitialCreate
+    ```
+4.  Once the migration file is generated, apply it to the database by running:
+    ```powershell
+    Update-Database
+    ```
+
+This will create the database provided in the connection string and seed it with the initial Analysts and Assets.

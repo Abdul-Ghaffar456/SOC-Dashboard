@@ -1,0 +1,9 @@
+# RDLC Report Setup
+
+1.  **Report Wrapper**: A `ReportForm` has been added with a `ReportViewer` control.
+2.  **Access**: You need to link this form to the Dashboard button.
+3.  **Design**: Since you have the RDLC extension installed:
+    *   Right-click the project -> Add New Item -> Report.
+    *   Design your report (Dataset usually from `Incident` or `Analyst` objects).
+    *   Open `ReportForm.cs` and set `reportViewer1.LocalReport.ReportPath = "YourReport.rdlc";`.
+    *   Bind data sources: `reportViewer1.LocalReport.DataSources.Add(new ReportDataSource("DataSet1", data));`.
